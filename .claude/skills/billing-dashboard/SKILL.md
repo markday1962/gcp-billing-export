@@ -172,6 +172,13 @@ the summary totals from one exact `ROLLUP(source, environment)` query rather
 than summing per-service rounded rows, and assert AWS + Marketplace equals
 the all-in total. The AWS card adds a Marketplace product table.
 
+**AWS all-in row (user, 2026-12-01):** a top-level "AWS All services (inc.
+Marketplace, inc VAT)" row sits **first** among the AWS rows, above AWS
+Marketplace, showing the ROLLUP grand total (the whole AWS bill; Nov 2026
+USD 4,470.98 = 483.25 Marketplace + 3,987.73 excluding). The two rows below
+it stay top-level (not `sub-row`) but sum to it exactly, and the caption
+says so.
+
 **GCP row order (user, 2026-10-05) — supersedes the order listed in step
 3a:** under GCP All services, group UK together, then US: UK Platform COGS,
 UK API COGS, UK R&D Platform COGS, UK R&D API COGS, then US Platform COGS.
